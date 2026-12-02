@@ -1,9 +1,9 @@
 {
-  "run_id": "20261201T005152Z-86ad4461",
-  "generated_at": "2026-12-01T00:52:00.522869Z",
+  "run_id": "20261202T095925Z-5ba261a1",
+  "generated_at": "2026-12-02T09:59:46.113913Z",
   "sources": {
     "frankfurter": 2040,
-    "fred": 2445,
+    "fred": 2448,
     "treasury": 214,
     "fdic": 10000,
     "world_bank": 60
