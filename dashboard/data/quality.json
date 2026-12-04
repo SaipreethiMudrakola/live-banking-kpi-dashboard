@@ -1,10 +1,10 @@
 {
-  "overall_score": 93.0,
+  "overall_score": 95.0,
   "status": "pass",
   "datasets": [
     {
       "dataset": "fx_rates",
-      "row_count": 2040,
+      "row_count": 2048,
       "column_count": 5,
       "missing_values": {
         "date": 0,
@@ -18,12 +18,12 @@
         "rate": 0
       },
       "freshness": {
-        "latest_date": "2026-12-02",
-        "days_stale": 1,
+        "latest_date": "2026-12-04",
+        "days_stale": 0,
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-03T14:23:15.737824Z"
+      "checked_at": "2026-12-04T20:14:07.667752Z"
     },
     {
       "dataset": "interest_rates",
@@ -41,16 +41,16 @@
         "value": 0
       },
       "freshness": {
-        "latest_date": "2026-12-02",
+        "latest_date": "2026-12-03",
         "days_stale": 1,
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-03T14:23:15.740858Z"
+      "checked_at": "2026-12-04T20:14:07.670828Z"
     },
     {
       "dataset": "treasury_rates",
-      "row_count": 214,
+      "row_count": 230,
       "column_count": 4,
       "missing_values": {
         "date": 0,
@@ -63,12 +63,12 @@
         "avg_interest_rate_amt": 0
       },
       "freshness": {
-        "latest_date": "2026-10-31",
-        "days_stale": 33,
-        "status": "aging"
+        "latest_date": "2026-11-30",
+        "days_stale": 4,
+        "status": "fresh"
       },
-      "quality_score": 90.0,
-      "checked_at": "2026-12-03T14:23:15.742990Z"
+      "quality_score": 100.0,
+      "checked_at": "2026-12-04T20:14:07.673045Z"
     },
     {
       "dataset": "bank_financials",
@@ -100,11 +100,11 @@
       },
       "freshness": {
         "latest_date": "2026-09-30",
-        "days_stale": 64,
+        "days_stale": 65,
         "status": "stale"
       },
       "quality_score": 74.9,
-      "checked_at": "2026-12-03T14:23:15.754619Z"
+      "checked_at": "2026-12-04T20:14:07.685317Z"
     },
     {
       "dataset": "world_bank_indicators",
@@ -129,7 +129,7 @@
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-03T14:23:15.756608Z"
+      "checked_at": "2026-12-04T20:14:07.687334Z"
     }
   ]
 }
