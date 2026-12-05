@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:14:07.751204Z",
+  "generated_at": "2026-12-05T19:46:44.615204Z",
   "rates": {
     "fed_funds": {
       "value": 3.88,
@@ -13,7 +13,7 @@
     },
     "prime_rate": {
       "value": 7.0,
-      "date": "2026-11-23",
+      "date": "2026-12-03",
       "series_id": "DPRIME"
     },
     "sofr": {
@@ -22,32 +22,12 @@
       "series_id": "SOFR"
     },
     "treasury_10y": {
-      "value": 5.07,
-      "date": "2026-12-02",
+      "value": 5.08,
+      "date": "2026-12-03",
       "series_id": "DGS10"
     }
   },
   "rate_history": [
-    {
-      "date": "2025-12-04",
-      "series_name": "treasury_10y",
-      "value": 4.11
-    },
-    {
-      "date": "2025-12-04",
-      "series_name": "prime_rate",
-      "value": 7.0
-    },
-    {
-      "date": "2025-12-04",
-      "series_name": "mortgage_30y",
-      "value": 6.19
-    },
-    {
-      "date": "2025-12-04",
-      "series_name": "sofr",
-      "value": 3.92
-    },
     {
       "date": "2025-12-05",
       "series_name": "treasury_10y",
@@ -4025,6 +4005,11 @@
     },
     {
       "date": "2026-11-24",
+      "series_name": "prime_rate",
+      "value": 7.0
+    },
+    {
+      "date": "2026-11-24",
       "series_name": "sofr",
       "value": 3.94
     },
@@ -4032,6 +4017,11 @@
       "date": "2026-11-25",
       "series_name": "treasury_10y",
       "value": 4.85
+    },
+    {
+      "date": "2026-11-25",
+      "series_name": "prime_rate",
+      "value": 7.0
     },
     {
       "date": "2026-11-25",
@@ -4044,9 +4034,19 @@
       "value": 3.95
     },
     {
+      "date": "2026-11-26",
+      "series_name": "prime_rate",
+      "value": 7.0
+    },
+    {
       "date": "2026-11-27",
       "series_name": "treasury_10y",
       "value": 4.94
+    },
+    {
+      "date": "2026-11-27",
+      "series_name": "prime_rate",
+      "value": 7.0
     },
     {
       "date": "2026-11-27",
@@ -4060,6 +4060,11 @@
     },
     {
       "date": "2026-11-30",
+      "series_name": "prime_rate",
+      "value": 7.0
+    },
+    {
+      "date": "2026-11-30",
       "series_name": "sofr",
       "value": 4.03
     },
@@ -4067,6 +4072,11 @@
       "date": "2026-12-01",
       "series_name": "treasury_10y",
       "value": 5.06
+    },
+    {
+      "date": "2026-12-01",
+      "series_name": "prime_rate",
+      "value": 7.0
     },
     {
       "date": "2026-12-01",
@@ -4080,8 +4090,23 @@
     },
     {
       "date": "2026-12-02",
+      "series_name": "prime_rate",
+      "value": 7.0
+    },
+    {
+      "date": "2026-12-02",
       "series_name": "sofr",
       "value": 3.99
+    },
+    {
+      "date": "2026-12-03",
+      "series_name": "treasury_10y",
+      "value": 5.08
+    },
+    {
+      "date": "2026-12-03",
+      "series_name": "prime_rate",
+      "value": 7.0
     },
     {
       "date": "2026-12-03",
@@ -7121,7 +7146,7 @@
     "datasets": [
       {
         "dataset": "fx_rates",
-        "row_count": 2048,
+        "row_count": 2040,
         "column_count": 5,
         "missing_values": {
           "date": 0,
@@ -7136,15 +7161,15 @@
         },
         "freshness": {
           "latest_date": "2026-12-04",
-          "days_stale": 0,
+          "days_stale": 1,
           "status": "fresh"
         },
         "quality_score": 100.0,
-        "checked_at": "2026-12-04T20:14:07.667752Z"
+        "checked_at": "2026-12-05T19:46:44.559572Z"
       },
       {
         "dataset": "interest_rates",
-        "row_count": 2451,
+        "row_count": 2457,
         "column_count": 5,
         "missing_values": {
           "date": 0,
@@ -7159,11 +7184,11 @@
         },
         "freshness": {
           "latest_date": "2026-12-03",
-          "days_stale": 1,
+          "days_stale": 2,
           "status": "fresh"
         },
         "quality_score": 100.0,
-        "checked_at": "2026-12-04T20:14:07.670828Z"
+        "checked_at": "2026-12-05T19:46:44.561626Z"
       },
       {
         "dataset": "treasury_rates",
@@ -7181,11 +7206,11 @@
         },
         "freshness": {
           "latest_date": "2026-11-30",
-          "days_stale": 4,
+          "days_stale": 5,
           "status": "fresh"
         },
         "quality_score": 100.0,
-        "checked_at": "2026-12-04T20:14:07.673045Z"
+        "checked_at": "2026-12-05T19:46:44.563090Z"
       },
       {
         "dataset": "bank_financials",
@@ -7217,11 +7242,11 @@
         },
         "freshness": {
           "latest_date": "2026-09-30",
-          "days_stale": 65,
+          "days_stale": 66,
           "status": "stale"
         },
         "quality_score": 74.9,
-        "checked_at": "2026-12-04T20:14:07.685317Z"
+        "checked_at": "2026-12-05T19:46:44.570425Z"
       },
       {
         "dataset": "world_bank_indicators",
@@ -7246,7 +7271,7 @@
           "status": "fresh"
         },
         "quality_score": 100.0,
-        "checked_at": "2026-12-04T20:14:07.687334Z"
+        "checked_at": "2026-12-05T19:46:44.571590Z"
       }
     ]
   }
