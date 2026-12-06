@@ -19,15 +19,15 @@
       },
       "freshness": {
         "latest_date": "2026-12-04",
-        "days_stale": 1,
+        "days_stale": 2,
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-05T19:46:44.559572Z"
+      "checked_at": "2026-12-06T19:46:52.790760Z"
     },
     {
       "dataset": "interest_rates",
-      "row_count": 2457,
+      "row_count": 2454,
       "column_count": 5,
       "missing_values": {
         "date": 0,
@@ -42,15 +42,15 @@
       },
       "freshness": {
         "latest_date": "2026-12-03",
-        "days_stale": 2,
+        "days_stale": 3,
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-05T19:46:44.561626Z"
+      "checked_at": "2026-12-06T19:46:52.792660Z"
     },
     {
       "dataset": "treasury_rates",
-      "row_count": 230,
+      "row_count": 213,
       "column_count": 4,
       "missing_values": {
         "date": 0,
@@ -64,11 +64,11 @@
       },
       "freshness": {
         "latest_date": "2026-11-30",
-        "days_stale": 5,
+        "days_stale": 6,
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-05T19:46:44.563090Z"
+      "checked_at": "2026-12-06T19:46:52.793951Z"
     },
     {
       "dataset": "bank_financials",
@@ -100,11 +100,11 @@
       },
       "freshness": {
         "latest_date": "2026-09-30",
-        "days_stale": 66,
+        "days_stale": 67,
         "status": "stale"
       },
       "quality_score": 74.9,
-      "checked_at": "2026-12-05T19:46:44.570425Z"
+      "checked_at": "2026-12-06T19:46:52.800698Z"
     },
     {
       "dataset": "world_bank_indicators",
@@ -129,7 +129,7 @@
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-05T19:46:44.571590Z"
+      "checked_at": "2026-12-06T19:46:52.801845Z"
     }
   ]
 }
