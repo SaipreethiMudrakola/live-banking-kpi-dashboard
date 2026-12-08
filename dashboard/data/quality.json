@@ -1,5 +1,5 @@
 {
-  "overall_score": 95.0,
+  "overall_score": 93.0,
   "status": "pass",
   "datasets": [
     {
@@ -18,16 +18,16 @@
         "rate": 0
       },
       "freshness": {
-        "latest_date": "2026-12-04",
-        "days_stale": 2,
+        "latest_date": "2026-12-07",
+        "days_stale": 1,
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-06T19:46:52.790760Z"
+      "checked_at": "2026-12-08T01:07:22.724028Z"
     },
     {
       "dataset": "interest_rates",
-      "row_count": 2454,
+      "row_count": 2449,
       "column_count": 5,
       "missing_values": {
         "date": 0,
@@ -41,12 +41,12 @@
         "value": 0
       },
       "freshness": {
-        "latest_date": "2026-12-03",
-        "days_stale": 3,
+        "latest_date": "2026-12-04",
+        "days_stale": 4,
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-06T19:46:52.792660Z"
+      "checked_at": "2026-12-08T01:07:22.726932Z"
     },
     {
       "dataset": "treasury_rates",
@@ -64,11 +64,11 @@
       },
       "freshness": {
         "latest_date": "2026-11-30",
-        "days_stale": 6,
-        "status": "fresh"
+        "days_stale": 8,
+        "status": "aging"
       },
-      "quality_score": 100.0,
-      "checked_at": "2026-12-06T19:46:52.793951Z"
+      "quality_score": 90.0,
+      "checked_at": "2026-12-08T01:07:22.728947Z"
     },
     {
       "dataset": "bank_financials",
@@ -100,11 +100,11 @@
       },
       "freshness": {
         "latest_date": "2026-09-30",
-        "days_stale": 67,
+        "days_stale": 69,
         "status": "stale"
       },
       "quality_score": 74.9,
-      "checked_at": "2026-12-06T19:46:52.800698Z"
+      "checked_at": "2026-12-08T01:07:22.739114Z"
     },
     {
       "dataset": "world_bank_indicators",
@@ -129,7 +129,7 @@
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-06T19:46:52.801845Z"
+      "checked_at": "2026-12-08T01:07:22.740898Z"
     }
   ]
 }
