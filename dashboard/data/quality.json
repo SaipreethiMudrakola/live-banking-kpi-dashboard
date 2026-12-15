@@ -1,6 +1,6 @@
 {
-  "overall_score": 93.0,
-  "status": "pass",
+  "overall_score": 73.0,
+  "status": "warn",
   "datasets": [
     {
       "dataset": "fx_rates",
@@ -18,16 +18,16 @@
         "rate": 0
       },
       "freshness": {
-        "latest_date": "2026-12-11",
-        "days_stale": 3,
+        "latest_date": "2026-12-14",
+        "days_stale": 1,
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-14T03:05:05.293214Z"
+      "checked_at": "2026-12-15T09:25:27.432302Z"
     },
     {
       "dataset": "interest_rates",
-      "row_count": 2445,
+      "row_count": 2450,
       "column_count": 5,
       "missing_values": {
         "date": 0,
@@ -41,12 +41,12 @@
         "value": 0
       },
       "freshness": {
-        "latest_date": "2026-12-10",
+        "latest_date": "2026-12-11",
         "days_stale": 4,
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-14T03:05:05.296031Z"
+      "checked_at": "2026-12-15T09:25:27.434397Z"
     },
     {
       "dataset": "treasury_rates",
@@ -64,11 +64,11 @@
       },
       "freshness": {
         "latest_date": "2026-11-30",
-        "days_stale": 14,
+        "days_stale": 15,
         "status": "aging"
       },
       "quality_score": 90.0,
-      "checked_at": "2026-12-14T03:05:05.298012Z"
+      "checked_at": "2026-12-15T09:25:27.435735Z"
     },
     {
       "dataset": "bank_financials",
@@ -100,36 +100,26 @@
       },
       "freshness": {
         "latest_date": "2026-09-30",
-        "days_stale": 75,
+        "days_stale": 76,
         "status": "stale"
       },
       "quality_score": 74.9,
-      "checked_at": "2026-12-14T03:05:05.308163Z"
+      "checked_at": "2026-12-15T09:25:27.443263Z"
     },
     {
       "dataset": "world_bank_indicators",
-      "row_count": 60,
-      "column_count": 6,
-      "missing_values": {
-        "year": 0,
-        "indicator_code": 0,
-        "indicator_name": 0,
-        "country": 0,
-        "value": 0,
-        "source": 0
-      },
+      "row_count": 0,
+      "column_count": 0,
+      "missing_values": {},
       "duplicate_rows": 0,
-      "odd_values": {
-        "year": 0,
-        "value": 0
-      },
+      "odd_values": {},
       "freshness": {
-        "latest_date": "2025",
-        "days_stale": 365,
-        "status": "fresh"
+        "latest_date": null,
+        "days_stale": null,
+        "status": "unknown"
       },
-      "quality_score": 100.0,
-      "checked_at": "2026-12-14T03:05:05.309942Z"
+      "quality_score": 0.0,
+      "checked_at": "2026-12-15T09:25:27.443316Z"
     }
   ]
 }
