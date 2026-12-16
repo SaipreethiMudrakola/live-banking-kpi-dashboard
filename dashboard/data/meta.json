@@ -1,14 +1,14 @@
 {
-  "run_id": "20261215T092129Z-d4f3d51f",
-  "generated_at": "2026-12-15T09:25:27.486480Z",
+  "run_id": "20261216T053008Z-0b5589be",
+  "generated_at": "2026-12-16T05:31:50.288860Z",
   "sources": {
     "frankfurter": 2040,
-    "fred": 2450,
+    "fred": 2453,
     "treasury": 213,
     "fdic": 10000,
-    "world_bank": 0
+    "world_bank": 60
   },
   "fred_key_present": true,
-  "quality_status": "warn",
-  "overall_quality_score": 73.0
+  "quality_status": "pass",
+  "overall_quality_score": 93.0
 }
