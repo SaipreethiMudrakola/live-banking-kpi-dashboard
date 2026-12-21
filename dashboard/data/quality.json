@@ -4,7 +4,7 @@
   "datasets": [
     {
       "dataset": "fx_rates",
-      "row_count": 2040,
+      "row_count": 2048,
       "column_count": 5,
       "missing_values": {
         "date": 0,
@@ -18,16 +18,16 @@
         "rate": 0
       },
       "freshness": {
-        "latest_date": "2026-12-18",
-        "days_stale": 2,
+        "latest_date": "2026-12-21",
+        "days_stale": 0,
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-20T16:41:39.945782Z"
+      "checked_at": "2026-12-21T20:43:31.226088Z"
     },
     {
       "dataset": "interest_rates",
-      "row_count": 2451,
+      "row_count": 2448,
       "column_count": 5,
       "missing_values": {
         "date": 0,
@@ -41,12 +41,12 @@
         "value": 0
       },
       "freshness": {
-        "latest_date": "2026-12-17",
+        "latest_date": "2026-12-18",
         "days_stale": 3,
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-20T16:41:39.947885Z"
+      "checked_at": "2026-12-21T20:43:31.228824Z"
     },
     {
       "dataset": "treasury_rates",
@@ -64,11 +64,11 @@
       },
       "freshness": {
         "latest_date": "2026-11-30",
-        "days_stale": 20,
+        "days_stale": 21,
         "status": "aging"
       },
       "quality_score": 90.0,
-      "checked_at": "2026-12-20T16:41:39.949293Z"
+      "checked_at": "2026-12-21T20:43:31.230676Z"
     },
     {
       "dataset": "bank_financials",
@@ -100,11 +100,11 @@
       },
       "freshness": {
         "latest_date": "2026-09-30",
-        "days_stale": 81,
+        "days_stale": 82,
         "status": "stale"
       },
       "quality_score": 74.9,
-      "checked_at": "2026-12-20T16:41:39.957063Z"
+      "checked_at": "2026-12-21T20:43:31.240354Z"
     },
     {
       "dataset": "world_bank_indicators",
@@ -129,7 +129,7 @@
         "status": "fresh"
       },
       "quality_score": 100.0,
-      "checked_at": "2026-12-20T16:41:39.958297Z"
+      "checked_at": "2026-12-21T20:43:31.241896Z"
     }
   ]
 }

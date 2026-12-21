@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:41:40.007286Z",
+  "generated_at": "2026-12-21T20:43:31.294851Z",
   "rates": {
     "fed_funds": {
       "value": 3.88,
@@ -17,8 +17,8 @@
       "series_id": "DPRIME"
     },
     "sofr": {
-      "value": 4.17,
-      "date": "2026-12-17",
+      "value": 4.18,
+      "date": "2026-12-18",
       "series_id": "SOFR"
     },
     "treasury_10y": {
@@ -4087,79 +4087,64 @@
       "date": "2026-12-17",
       "series_name": "sofr",
       "value": 4.17
+    },
+    {
+      "date": "2026-12-18",
+      "series_name": "sofr",
+      "value": 4.18
     }
   ],
   "fx_latest": [
     {
       "currency": "AUD",
-      "rate": 1.546,
-      "date": "2026-12-18",
+      "rate": 1.5426,
+      "date": "2026-12-21",
       "base": "USD"
     },
     {
       "currency": "CAD",
-      "rate": 1.4437,
-      "date": "2026-12-18",
+      "rate": 1.4412,
+      "date": "2026-12-21",
       "base": "USD"
     },
     {
       "currency": "CHF",
-      "rate": 0.86818,
-      "date": "2026-12-18",
+      "rate": 0.86644,
+      "date": "2026-12-21",
       "base": "USD"
     },
     {
       "currency": "CNY",
-      "rate": 6.7038,
-      "date": "2026-12-18",
+      "rate": 6.7042,
+      "date": "2026-12-21",
       "base": "USD"
     },
     {
       "currency": "EUR",
-      "rate": 0.93423,
-      "date": "2026-12-18",
+      "rate": 0.93397,
+      "date": "2026-12-21",
       "base": "USD"
     },
     {
       "currency": "GBP",
-      "rate": 0.78146,
-      "date": "2026-12-18",
+      "rate": 0.78213,
+      "date": "2026-12-21",
       "base": "USD"
     },
     {
       "currency": "INR",
-      "rate": 92.31,
-      "date": "2026-12-18",
+      "rate": 92.38,
+      "date": "2026-12-21",
       "base": "USD"
     },
     {
       "currency": "JPY",
-      "rate": 161.5,
-      "date": "2026-12-18",
+      "rate": 161.62,
+      "date": "2026-12-21",
       "base": "USD"
     }
   ],
   "fx_history": [
-    {
-      "date": "2026-06-23",
-      "currency": "EUR",
-      "rate": 0.87781
-    },
-    {
-      "date": "2026-06-23",
-      "currency": "GBP",
-      "rate": 0.75667
-    },
-    {
-      "date": "2026-06-23",
-      "currency": "INR",
-      "rate": 94.74
-    },
-    {
-      "date": "2026-06-23",
-      "currency": "JPY",
-      "rate": 161.53
-    },
     {
       "date": "2026-06-24",
       "currency": "EUR",
@@ -6719,6 +6704,26 @@
       "date": "2026-12-18",
       "currency": "JPY",
       "rate": 161.5
+    },
+    {
+      "date": "2026-12-21",
+      "currency": "EUR",
+      "rate": 0.93397
+    },
+    {
+      "date": "2026-12-21",
+      "currency": "GBP",
+      "rate": 0.78213
+    },
+    {
+      "date": "2026-12-21",
+      "currency": "INR",
+      "rate": 92.38
+    },
+    {
+      "date": "2026-12-21",
+      "currency": "JPY",
+      "rate": 161.62
     }
   ],
   "bank_system": {
@@ -7096,7 +7101,7 @@
     "datasets": [
       {
         "dataset": "fx_rates",
-        "row_count": 2040,
+        "row_count": 2048,
         "column_count": 5,
         "missing_values": {
           "date": 0,
@@ -7110,16 +7115,16 @@
           "rate": 0
         },
         "freshness": {
-          "latest_date": "2026-12-18",
-          "days_stale": 2,
+          "latest_date": "2026-12-21",
+          "days_stale": 0,
           "status": "fresh"
         },
         "quality_score": 100.0,
-        "checked_at": "2026-12-20T16:41:39.945782Z"
+        "checked_at": "2026-12-21T20:43:31.226088Z"
       },
       {
         "dataset": "interest_rates",
-        "row_count": 2451,
+        "row_count": 2448,
         "column_count": 5,
         "missing_values": {
           "date": 0,
@@ -7133,12 +7138,12 @@
           "value": 0
         },
         "freshness": {
-          "latest_date": "2026-12-17",
+          "latest_date": "2026-12-18",
           "days_stale": 3,
           "status": "fresh"
         },
         "quality_score": 100.0,
-        "checked_at": "2026-12-20T16:41:39.947885Z"
+        "checked_at": "2026-12-21T20:43:31.228824Z"
       },
       {
         "dataset": "treasury_rates",
@@ -7156,11 +7161,11 @@
         },
         "freshness": {
           "latest_date": "2026-11-30",
-          "days_stale": 20,
+          "days_stale": 21,
           "status": "aging"
         },
         "quality_score": 90.0,
-        "checked_at": "2026-12-20T16:41:39.949293Z"
+        "checked_at": "2026-12-21T20:43:31.230676Z"
       },
       {
         "dataset": "bank_financials",
@@ -7192,11 +7197,11 @@
         },
         "freshness": {
           "latest_date": "2026-09-30",
-          "days_stale": 81,
+          "days_stale": 82,
           "status": "stale"
         },
         "quality_score": 74.9,
-        "checked_at": "2026-12-20T16:41:39.957063Z"
+        "checked_at": "2026-12-21T20:43:31.240354Z"
       },
       {
         "dataset": "world_bank_indicators",
@@ -7221,7 +7226,7 @@
           "status": "fresh"
         },
         "quality_score": 100.0,
-        "checked_at": "2026-12-20T16:41:39.958297Z"
+        "checked_at": "2026-12-21T20:43:31.241896Z"
       }
     ]
   }
